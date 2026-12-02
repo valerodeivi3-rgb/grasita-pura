@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grasita Pura · Perfumes Árabes en Ica</title>
+<meta name="description" content="Grasita Pura: perfumes árabes originales en Ica, Perú. Oud, ámbar, almizcle y más. Pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0906; --bg2:#14100a; --card:#18130c;
+    --gold:#c9a227; --gold-l:#f3d77a; --gold-d:#a67c1b;
+    --cream:#f2e8d5; --muted:#b5a88f;
+    --grad:linear-gradient(135deg,#f3d77a 0%,#c9a227 45%,#a67c1b 100%);
+    --line:rgba(201,162,39,.25);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--cream);font-family:Inter,system-ui,sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  .wrap{width:min(1150px,100% - 32px);margin-inline:auto}
+
+  /* Patrón geométrico árabe */
+  .pattern{position:absolute;inset:0;pointer-events:none;opacity:.07;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c9a227' stroke-width='1'%3E%3Cpath d='M40 8 L49 31 L72 40 L49 49 L40 72 L31 49 L8 40 L31 31Z'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Ccircle cx='40' cy='40' r='6'/%3E%3C/g%3E%3C/svg%3E");}
+
+  .gold-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h1,h2,h3{font-family:Cinzel,serif;font-weight:700;letter-spacing:.04em;line-height:1.15}
+  .eyebrow{font-family:Amiri,serif;color:var(--gold);font-size:1.25rem;letter-spacing:.05em}
+  .section{position:relative;padding:96px 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 56px}
+  .section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:.3em 0 .4em}
+  .section-head p{color:var(--muted)}
+  .divider{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:18px;color:var(--gold)}
+  .divider::before,.divider::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-weight:500;font-size:.95rem;letter-spacing:.03em;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:none}
+  .btn-gold{background:var(--grad);color:#1a1206;box-shadow:0 8px 30px rgba(201,162,39,.25)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(201,162,39,.4)}
+  .btn-ghost{border:1px solid var(--gold);color:var(--gold-l)}
+  .btn-ghost:hover{background:rgba(201,162,39,.1)}
+  .btn svg{width:18px;height:18px}
+
+  /* Navbar */
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(11,9,6,.88);backdrop-filter:blur(10px);border-color:var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{display:flex;align-items:baseline;gap:10px}
+  .logo b{font-family:Cinzel,serif;font-size:1.3rem;letter-spacing:.08em}
+  .logo span{font-family:Amiri,serif;color:var(--gold);font-size:1.3rem}
+  .nav-links{display:flex;gap:28px;font-size:.9rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--gold-l)}
+  .nav-cta{padding:10px 20px;font-size:.85rem}
+  @media (max-width:820px){.nav-links{display:none}}
+  @media (max-width:420px){.nav-cta span{display:none}.nav-cta{padding:10px 12px}}
+
+  /* Hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden;
+    background:radial-gradient(ellipse at 70% 45%,rgba(201,162,39,.18),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(166,124,27,.12),transparent 50%),var(--bg)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;z-index:2}
+  .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);margin:.25em 0 .35em}
+  .hero p.lead{font-family:"Cormorant Garamond",serif;font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--muted);max-width:520px;font-style:italic}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+  .hero-badges{display:flex;gap:26px;margin-top:42px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+  .hero-badges strong{display:block;font-family:Cinzel,serif;font-size:1.4rem;color:var(--gold-l)}
+  .hero-art{position:relative;display:flex;justify-content:center}
+  .arch{position:relative;width:min(360px,80vw);aspect-ratio:3/4;border-radius:180px 180px 16px 16px;border:1px solid var(--line);
+    background:radial-gradient(circle at 50% 60%,rgba(201,162,39,.22),transparent 65%),linear-gradient(180deg,#1b150c,#0e0b07);display:flex;align-items:flex-end;justify-content:center;padding-bottom:30px;overflow:hidden}
+  .arch::before{content:"";position:absolute;inset:12px;border-radius:170px 170px 10px 10px;border:1px solid rgba(201,162,39,.15)}
+  .bottle{width:62%;filter:drop-shadow(0 20px 40px rgba(201,162,39,.35));animation:float 6s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-12px)}}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero p.lead{margin-inline:auto}.hero-ctas,.hero-badges{justify-content:center}.hero-art{order:-1}.arch{width:min(260px,70vw)}}
+
+  /* Humo / partículas */
+  .smoke{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+  .smoke i{position:absolute;bottom:-20px;width:6px;height:6px;border-radius:50%;background:var(--gold-l);opacity:0;filter:blur(1px);animation:rise linear infinite}
+  @keyframes rise{0%{transform:translate(0,0) scale(.6);opacity:0}15%{opacity:.7}100%{transform:translate(var(--dx),-100vh) scale(1.4);opacity:0}}
+
+  /* Por qué */
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .feature{padding:32px 24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--card),transparent);text-align:center;transition:transform .3s,border-color .3s}
+  .feature:hover{transform:translateY(-4px);border-color:var(--gold)}
+  .feature .ic{width:54px;height:54px;margin:0 auto 16px;display:grid;place-items:center;border:1px solid var(--gold);transform:rotate(45deg);border-radius:8px}
+  .feature .ic svg{transform:rotate(-45deg);width:24px;height:24px;stroke:var(--gold-l)}
+  .feature h3{font-size:1rem;margin-bottom:8px}
+  .feature p{font-size:.9rem;color:var(--muted)}
+  @media (max-width:900px){.features{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:500px){.features{grid-template-columns:1fr}}
+
+  /* Catálogo */
+  #catalogo{background:var(--bg2)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.grid{grid-template-columns:1fr}}
+  .card{position:relative;border:1px solid var(--line);border-radius:160px 160px 16px 16px;background:var(--card);padding:18px 18px 24px;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s}
+  .card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 30px rgba(201,162,39,.12)}
+  .card .img{border-radius:145px 145px 10px 10px;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden;margin-bottom:20px}
+  .card .img svg{width:46%}
+  .card .img{background:#fff;border:1px solid var(--line);box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 7px rgba(201,162,39,.35)}
+  .card .img img{width:100%;height:100%;object-fit:contain;padding:22px 14px 10px;transition:transform .5s}
+  .card:hover .img img{transform:scale(1.05)}
+  .tag{position:absolute;top:28px;right:24px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--grad);color:#1a1206;padding:4px 10px;border-radius:999px;font-weight:600}
+  .card h3{font-size:1.2rem;text-align:center}
+  .card .ar{font-family:Amiri,serif;color:var(--gold);text-align:center;font-size:1.1rem}
+  .kind{text-align:center;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+  .desc{text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.1rem;color:var(--muted);margin:8px 0 14px}
+  .notes-label{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-l);text-align:center;margin-bottom:8px}
+  .notes{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:20px}
+  .notes li{font-size:.78rem;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--cream)}
+  .card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .price{font-family:Cinzel,serif;font-size:1.3rem;color:var(--gold-l)}
+  .price small{font-family:Inter;font-size:.75rem;color:var(--muted);display:block;letter-spacing:0}
+  .card .btn{padding:11px 20px;font-size:.85rem}
+
+  /* Familias */
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+  .chip{padding:14px 26px;border:1px solid var(--line);border-radius:999px;font-family:"Cormorant Garamond",serif;font-size:1.2rem;display:flex;align-items:center;gap:10px;transition:all .25s;cursor:pointer;background:transparent;color:var(--cream)}
+  .chip:hover{border-color:var(--gold);background:rgba(201,162,39,.08);color:var(--gold-l)}
+  .chip span{font-family:Amiri,serif;color:var(--gold)}
+
+  /* Testimonios */
+  #opiniones{background:var(--bg2)}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:900px){.quotes{grid-template-columns:1fr}}
+  .quote{padding:30px;border:1px solid var(--line);border-radius:16px;background:var(--card);position:relative}
+  .quote::before{content:"“";position:absolute;top:-6px;left:20px;font-family:Cinzel,serif;font-size:4rem;color:var(--gold);opacity:.5}
+  .quote p{font-family:"Cormorant Garamond",serif;font-size:1.2rem;font-style:italic;margin:14px 0 18px}
+  .stars{color:var(--gold);letter-spacing:3px}
+  .who{font-size:.85rem;color:var(--muted)}
+
+  /* Redes */
+  .social{text-align:center;position:relative;overflow:hidden}
+  .social-box{border:1px solid var(--line);border-radius:200px 200px 20px 20px;padding:70px 24px 56px;background:radial-gradient(ellipse at 50% 0%,rgba(201,162,39,.15),transparent 60%),var(--card);max-width:780px;margin:0 auto;position:relative}
+  .social-box h2{font-size:clamp(1.6rem,4vw,2.4rem);margin:.3em 0}
+  .social-box p{color:var(--muted);max-width:480px;margin:0 auto 30px}
+  .social-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  footer{border-top:1px solid var(--line);padding:40px 0;font-size:.85rem;color:var(--muted)}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+
+  /* WhatsApp flotante */
+  .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.4);transition:transform .25s}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+  .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2s infinite}
+  @keyframes ping{to{transform:scale(1.5);opacity:0}}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Botella SVG reutilizable -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d77a"/><stop offset=".5" stop-color="#c9a227"/><stop offset="1" stop-color="#7a5a10"/>
+    </linearGradient>
+    <linearGradient id="g-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a1d0a"/><stop offset=".35" stop-color="#6b4a12"/><stop offset=".6" stop-color="#3a280b"/><stop offset="1" stop-color="#1a1206"/>
+    </linearGradient>
+  </defs>
+  <symbol id="bottle" viewBox="0 0 120 200">
+    <path d="M60 4 C70 14 72 22 60 30 C48 22 50 14 60 4Z" fill="url(#g-gold)"/>
+    <rect x="50" y="28" width="20" height="10" rx="2" fill="url(#g-gold)"/>
+    <rect x="44" y="38" width="32" height="22" rx="4" fill="url(#g-gold)"/>
+    <path d="M52 60 h16 v10 c26 8 40 30 40 60 c0 36 -20 62 -48 62 s-48 -26 -48 -62 c0 -30 14 -52 40 -60z" fill="url(#g-glass)" stroke="url(#g-gold)" stroke-width="2.5"/>
+    <path d="M60 100 l9 21 22 9 -22 9 -9 21 -9 -21 -22 -9 22 -9z" fill="none" stroke="url(#g-gold)" stroke-width="1.8"/>
+    <circle cx="60" cy="130" r="5" fill="url(#g-gold)"/>
+    <path d="M30 105 c-4 14 -4 32 2 46" stroke="rgba(255,240,200,.35)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.9 1.9 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.2 5.4.2 11.9c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.8 5.8 0 1 0 5 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.3-1.6z"/></symbol>
+</svg>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="logo"><b class="gold-text">GRASITA PURA</b><span>عطور</span></a>
+    <div class="nav-links">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#catalogo">Perfumes</a>
+      <a href="#familias">Familias</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#redes">Redes</a>
+    </div>
+    <a class="btn btn-gold nav-cta js-wa" data-msg="Hola Grasita Pura, quisiera información sobre sus perfumes árabes." target="_blank" rel="noopener">
+      <svg><use href="#wa" fill="#1a1206"/></svg><span>Pedir ahora</span>
+    </a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="pattern"></div>
+  <div class="smoke" id="smoke"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">عطور عربية · Perfumes árabes</div>
+      <h1>La esencia de <span class="gold-text">Arabia</span>,<br>ahora en Ica</h1>
+      <p class="lead">Aromas que hablan por ti. Perfumes árabes originales, intensos y de larga duración — esencias que te acompañan.</p>
+      <div class="hero-ctas">
+        <a href="#catalogo" class="btn btn-gold">Ver perfumes</a>
+        <a class="btn btn-ghost js-wa" data-msg="Hola Grasita Pura, quiero que me recomienden un perfume." target="_blank" rel="noopener">
+          <svg><use href="#wa" fill="currentColor"/></svg>Pedir por WhatsApp
+        </a>
+      </div>
+      <div class="hero-badges">
+        <div><strong>100%</strong>Originales</div>
+        <div><strong>+12h</strong>De duración</div>
+        <div><strong>Ica</strong>Envíos a todo el Perú</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="arch"><svg class="bottle" viewBox="0 0 120 200"><use href="#bottle"/></svg></div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="nosotros">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">لماذا نحن</div>
+      <h2>¿Por qué <span class="gold-text">Grasita Pura</span>?</h2>
+      <p>Traemos la tradición perfumera de Medio Oriente a Ica, con atención cercana y precios justos.</p>
+      <div class="divider">✦</div>
+    </div>
+    <div class="features">
+      <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18.3 5.6 22l1.7-7.8L2 9.6 9 9z"/></svg></div><h3>100% Originales</h3><p>Perfumes auténticos importados de las mejores casas árabes.</p></div>
+      <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Larga duración</h3><p>Concentraciones altas que te acompañan de la mañana a la noche.</p></div>
+      <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Envíos</h3><p>Delivery en Ica y envíos a todo el Perú de forma segura.</p></div>
+      <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.2A8 8 0 1 1 21 12z"/></svg></div><h3>Asesoría</h3><p>Te ayudamos a encontrar tu fragancia ideal según tu estilo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalogo">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">مجموعتنا</div>
+      <h2>Nuestros <span class="gold-text">perfumes</span></h2>
+      <p>Tu aroma, tu mejor versión. Elige tu fragancia y pídela directo por WhatsApp.</p>
+      <div class="divider">✦</div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="section" id="familias">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">عائلات العطور</div>
+      <h2>Encuentra tu <span class="gold-text">familia olfativa</span></h2>
+      <p>Toca una familia y te recomendamos perfumes por WhatsApp.</p>
+      <div class="divider">✦</div>
+    </div>
+    <div class="chips reveal" id="chips"></div>
+  </div>
+</section>
+
+<section class="section" id="opiniones">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">آراء العملاء</div>
+      <h2>Lo que dicen <span class="gold-text">nuestros clientes</span></h2>
+      <div class="divider">✦</div>
+    </div>
+    <!-- TEXTO PROVISIONAL: reemplaza estas reseñas por opiniones reales de tus clientes -->
+    <div class="quotes">
+      <div class="quote reveal"><div class="stars">★★★★★</div><p>El aroma dura todo el día y me lo elogian siempre. La atención fue excelente.</p><div class="who">— Cliente de Ica</div></div>
+      <div class="quote reveal"><div class="stars">★★★★★</div><p>Me asesoraron por WhatsApp y acertaron con el perfume perfecto para mí.</p><div class="who">— Cliente de Ica</div></div>
+      <div class="quote reveal"><div class="stars">★★★★★</div><p>Llegó rápido y bien empacado. Ya voy por mi tercer perfume árabe.</p><div class="who">— Cliente de Lima</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section social" id="redes">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="social-box reveal">
+      <div class="eyebrow">تابعونا</div>
+      <h2>Síguenos en <span class="gold-text">redes</span></h2>
+      <p>Novedades, reseñas de fragancias y promociones exclusivas cada semana.</p>
+      <div class="social-btns">
+        <a class="btn btn-gold" id="ig-link" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Instagram</a>
+        <a class="btn btn-ghost" id="tt-link" target="_blank" rel="noopener"><svg><use href="#tt"/></svg>TikTok</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#inicio" class="logo"><b class="gold-text">GRASITA PURA</b><span>عطور</span></a>
+    <div>Perfumes árabes · Ica, Perú · WhatsApp 926 007 774</div>
+    <div>© <span id="year"></span> Grasita Pura</div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" data-msg="Hola Grasita Pura, quisiera información sobre sus perfumes árabes." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg><use href="#wa"/></svg>
+</a>
+
+<script>
+  /* ============ CONFIGURACIÓN: cambia solo esto ============ */
+  const CONFIG = {
+    whatsapp: "51926007774",            // Código de país 51 + tu número, sin espacios ni +
+    instagram: "grasita.pur4",          // Usuario de Instagram (sin @)
+    tiktok: "grasitapura_perfumes",     // Usuario de TikTok (sin @)
+  };
+
+  // Catálogo. Para usar foto real agrega: img: "fotos/mi-perfume.jpg"
+  const PERFUMES = [
+    { name:"Khamrah Dukhan",   desc:"Aromático y oriental",               notes:["Incienso","Especias","Ámbar","Maderas"],              price:149, tint:"#4a2a0c" },
+    { name:"9AM Dive",         desc:"Fresco y acuático",                  notes:["Notas marinas","Cítricos","Menta"],                   price:149, tint:"#0c2a3a" },
+    { name:"Le Falcone Black Coal", desc:"Ahumado e intenso",             notes:["Carbón","Cuero","Humo"],                              price:135, tint:"#1a1610" },
+    { name:"Silverado 83",     desc:"Fuerza y elegancia",                 notes:["Bergamota","Cedro","Sándalo"],                        price:129, tint:"#2c2a24" },
+    { name:"Asad",             desc:"Profundo y amaderado",               notes:["Chocolate negro","Café","Maderas"],                   price:135, tint:"#24180c" },
+    { name:"Hawas Malibu",     desc:"Un mar de frescura para el hombre moderno", notes:["Bergamota","Manzana","Notas acuáticas","Pachulí"], price:165, tint:"#0e2e33" },
+    { name:"Hawas Kobra",      desc:"Una serpiente de seducción intensa", notes:["Manzana","Pimienta","Cedro","Vainilla"],              price:165, tint:"#141210" },
+    { name:"Khamrah Qahwa",    desc:"Un café especiado, cálido y adictivo", notes:["Café","Vainilla","Canela","Tonka"],                 price:135, tint:"#3a210c" },
+    { name:"Royal Opal",       desc:"Elegancia atemporal con un toque de misterio", notes:["Jazmín","Gardenia","Ámbar gris","Almizcle"], price:139, tint:"#3a3122" },
+    { name:"Time Line",        desc:"Clasicismo y distinción para el día a día", notes:["Limón","Lavanda","Pimienta","Cedro"],        price:135, tint:"#132235" },
+    { name:"Ruby Enticing",    desc:"Un estallido de sensualidad femenina", notes:["Frutos rojos","Rosa","Vainilla","Almizcle"],        price:129, tint:"#3d0f14" },
+  ];
+
+  // Foto de cada perfume: fotos/<nombre-en-minusculas-con-guiones>.jpg
+  const slug = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+  const FAMILIAS = [
+    ["Oud","عود"],["Ámbar","عنبر"],["Almizcle","مسك"],["Floral","زهري"],["Dulce","حلو"],["Fresco","منعش"]
+  ];
+  /* ========================================================= */
+
+  const wa = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+
+  document.querySelectorAll(".js-wa").forEach(a => a.href = wa(a.dataset.msg));
+  document.getElementById("ig-link").href = `https://instagram.com/${CONFIG.instagram}`;
+  document.getElementById("tt-link").href = `https://www.tiktok.com/@${CONFIG.tiktok}`;
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  document.getElementById("grid").innerHTML = PERFUMES.map(p => `
+    <article class="card reveal">
+      ${p.tag ? `<span class="tag">${esc(p.tag)}</span>` : ""}
+      <div class="img">
+        <img src="${esc(p.img || `fotos/${slug(p.name)}.jpg`)}" alt="Perfume ${esc(p.name)}" loading="lazy">
+      </div>
+      <h3>${esc(p.name)}</h3>
+      <div class="kind">Eau de parfum</div>
+      <p class="desc">${esc(p.desc)}</p>
+      <div class="notes-label">Esencias</div>
+      <ul class="notes">${p.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
+      <div class="card-foot">
+        <div class="price">S/ ${p.price.toFixed(2)}</div>
+        <a class="btn btn-gold" target="_blank" rel="noopener" href="${wa(`Hola Grasita Pura, me interesa el perfume ${p.name}. ¿Tienen stock?`)}">
+          <svg><use href="#wa" fill="#1a1206"/></svg>Pedir
+        </a>
+      </div>
+    </article>`).join("");
+
+  document.getElementById("chips").innerHTML = FAMILIAS.map(([es, ar]) =>
+    `<a class="chip" target="_blank" rel="noopener" href="${wa(`Hola Grasita Pura, me gustan los perfumes ${es.toLowerCase()}s. ¿Qué me recomiendan?`)}">${es} <span>${ar}</span></a>`
+  ).join("");
+
+  // Partículas doradas tipo "aroma"
+  const smoke = document.getElementById("smoke");
+  for (let i = 0; i < 26; i++) {
+    const s = document.createElement("i");
+    s.style.left = Math.random() * 100 + "%";
+    s.style.setProperty("--dx", (Math.random() * 120 - 60) + "px");
+    s.style.animationDuration = 8 + Math.random() * 10 + "s";
+    s.style.animationDelay = -Math.random() * 18 + "s";
+    const z = 2 + Math.random() * 5; s.style.width = s.style.height = z + "px";
+    smoke.appendChild(s);
+  }
+
+  // Navbar al hacer scroll
+  const nav = document.getElementById("nav");
+  const onScroll = () => nav.classList.toggle("scrolled", scrollY > 30);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // Animación de aparición
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
